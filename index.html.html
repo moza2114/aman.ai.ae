@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aman.ai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+
+    <!-- الشريط الجانبي -->
+    <div class="sidebar">
+      <div class="sidebar-title">Aman.ai</div>
+
+      <button class="sidebar-btn" onclick="window.location.href='newchat.html'">
+        <span class="icon">+</span>
+        New Chat
+      </button>
+
+      <div>
+        <div class="sidebar-section-title">General</div>
+        <button class="sidebar-btn" onclick="window.location.href='settings.html'">
+          <span class="icon">⚙</span>
+          Settings
+        </button>
+        <button class="sidebar-btn" onclick="window.location.href='search.html'">
+          <span class="icon">🔍</span>
+          Search
+        </button>
+      </div>
+
+      <a class="login-bottom" href="login.html">Login</a>
+    </div>
+
+    <!-- المنطقة الرئيسية -->
+    <div class="main">
+      <div class="top-text">Higher Colleges of Technology</div>
+<div class="login-link">
+  
+</div>
+      <div class="logo-wrapper">
+        
+        <img src="logo.png" class="logo-img" alt="Aman.ai logo">
+        <div class="logo-text-main">Aman.ai</div>
+        <div class="logo-text-sub">AI-Driven Software Security Analyst Assistant</div>
+      </div>
+
+      <div class="welcome-text">
+        <h1>Welcome to Aman.ai</h1>
+        <p>
+          Your AI-powered assistant for analyzing, understanding, and improving software security with smart insights.
+        </p>
+      </div>
+
+      <div class="chat-box">
+        <div class="chat-placeholder">
+          Start a new conversation and ask Aman.ai about your software security, vulnerabilities, or best practices.
+        </div>
+
+        <div class="chat-input-wrapper">
+          <button class="chat-icon-btn" onclick="openAttachmentMenu()">📎</button>
+          <button class="chat-icon-btn">🎤</button>
+          <input class="chat-input" type="text" placeholder="Message Aman.ai..." />
+          <button class="chat-icon-btn send">➤</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <script>
+    function openAttachmentMenu() {
+      alert("Attachment options:\n\n- Upload File\n- Upload Image\n- Web Search\n\n");
+    }
+  </script>
+</body>
+</html>
